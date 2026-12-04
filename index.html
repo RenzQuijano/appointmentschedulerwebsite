@@ -1,0 +1,82 @@
+<!-- 
+      Author: Renz-Michael Quijano
+      Date: 12/1/2026
+      Appointment Scheduler Webiste html
+      Home page
+
+      Update:12/1/2026
+      Made all content for home page besides help button at top right of screen
+      
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!--Add css files and image for tab here-->
+    <link rel = "stylesheet" href = "styles/main.css">
+    <link rel = "stylesheet" href = "styles/menu.css">
+	<title>Appointment Scheduler</title>
+</head>
+
+<body>
+    <header>
+        <h3>Appointment<br>Keeper App</h3>
+
+    </header>
+
+    <nav>
+        <!--Menu Button-->
+        <input type = "checkbox" id = "checkbox-toggle"/>
+		<label for = "checkbox-toggle" class = "menu-btn"></label>
+
+        <!--Menu List-->
+        <ul class = "menu">
+            <li><a href = LINK FOR PROFILE>Profile</a></li>
+
+            <li><a class = "current">Home</a></li>
+
+            <li><a href = LINK FOR AVAILABILITY CALENDAR>Availability Calendar</a></li>
+
+            <li><a href = LINK FOR MY DOCUMENTS>My Documents</a></li>
+
+            <li><a href = LINK FOR INTAKE FORMS>Itake Forms</a></li>
+
+            <li><a href = LINK FOR SETTINGS>Settings</a></li>
+
+        </ul>
+
+        <h1>Home</h1>
+    </nav>
+
+    <main>
+        <h2>Upcoming Appointments</h2>
+
+        <table>
+
+            <tr>
+                <td>
+                    <a href = "LINK FOR APPT" class = "btn-link appt-link">
+                        <h3>March 15, 2027</h3>
+                        <p>10:00 AM - Room 204</p>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <a href = "LINK FOR APPT" class = "btn-link appt-link">
+                        <h3>March 20, 2027</h3>
+                        <p>10:00 AM - Room 204</p>
+                    </a>
+                </td>
+            </tr>
+
+        </table>
+
+            <a href = "../appointmentschedulerwebsite/bookapptpage/index.html" class = "btn-link new-appt">Schedule New Appointment</a>
+        
+    </main>
+
+</body>

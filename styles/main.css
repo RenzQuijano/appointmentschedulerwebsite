@@ -1,0 +1,95 @@
+/*
+      Author: Renz-Michael Quijano
+      Date: 12/1/2026
+      Main stylesheet for Appointment Scheduler
+
+      Update: 12/1/2026
+      Focusing mainly on small screen size first
+      Finished most of styling besides the help button
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+header {
+    background-color: lightgray;
+    padding: 0.8em;
+
+    h3 {
+        text-align: left;
+        font-size: 1.5em;
+    }
+}
+
+main {
+
+    h2 {
+        padding:  1em 2em;
+    }
+
+    table {
+        padding-left: 3em;
+
+        .appt-link {
+            display: flex;
+            flex-direction: column;
+            padding: 1em;
+            margin-top: -3px;
+            background-color: lightgray;
+
+            h3 {
+                text-align: left;
+                padding: 0.5em;
+                font-size: 1.2em;
+            }
+            
+            p {
+                text-align: left;
+                padding: 0.5em;
+                font-size: 1.2em;
+            }
+        }
+
+        /*Makes grouped buttons rounded*/
+        tr:first-child {
+            .appt-link {
+                border-radius: 20px 20px 0 0;
+            }
+        }
+
+        tr:last-child {
+            .appt-link {
+                border-radius: 0 0 20px 20px;
+            }
+        }
+    }
+
+    
+    .btn-link {
+        
+        border: 2px solid black;
+        
+
+        text-decoration: none;
+        color: black;
+
+        
+        
+    }
+
+    .new-appt {
+        display: inline-block;
+        margin-left: 3.3em;
+        margin-top: 2em;
+        padding: 1em;
+        background-color:limegreen;
+        border-radius: 10px;
+    }
+    
+
+
+
+}

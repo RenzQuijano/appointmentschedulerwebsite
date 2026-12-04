@@ -1,0 +1,64 @@
+/*
+      Author: Renz-Michael Quijano
+      Date: 12/1/2026
+      menu nav bar stylesheet for Appointment Scheduler
+
+      Update: 12/1/2026
+      Menu button is good
+      Navigation could look better. Will circle back if I have time
+*/
+
+/*Menu Button*/
+.menu-btn {
+        position: relative;
+        padding: 1em;
+        color: black;
+    }
+
+    .menu-btn::after {
+        content: "\2630";
+    }
+
+    #checkbox-toggle { display: none;}
+
+    #checkbox-toggle:checked ~ .menu {
+        display: block;
+    }
+
+    #checkbox-toggle:checked ~ .menu-btn::after {
+        content: "\2716";
+    }
+
+
+/*Pages*/
+.menu {
+    display: none;
+    list-style-type: none;
+    position: absolute;
+    background-color:lightgray;
+}
+
+nav {
+    position:relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 1em;
+    border-bottom: 2px solid black;
+}
+
+nav .menu {
+    margin-top: 24.7em;
+    margin-left: -1em;
+
+    a {
+        text-decoration: none;
+        color: black;
+        display: block;
+        padding: 1em;
+    }
+}
+
+nav a:hover {
+    background-color: gray;
+}

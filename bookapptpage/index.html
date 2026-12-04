@@ -1,0 +1,88 @@
+<!--
+    Author: Renz-Michael Quijano
+    Date: 12/3/2026
+    Appointment Scheduler Webiste html
+    Appointment Booking Page
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!--Add css files and image for tab here-->
+    <link rel = "stylesheet" href = "../styles/main.css">
+    <link rel = "stylesheet" href = "../styles/menu.css">
+    <link rel = "stylesheet" href = "../styles/pages.css">
+	<title>Book Appointment</title>
+</head>
+
+<body>
+    <header>
+        <h3>Appointment<br>Keeper App</h3>
+
+    </header>
+
+    <nav>
+        <!--Menu Button-->
+        <input type = "checkbox" id = "checkbox-toggle"/>
+		<label for = "checkbox-toggle" class = "menu-btn"></label>
+
+        <!--Menu List-->
+        <ul class = "menu">
+            <li><a href = LINK FOR PROFILE>Profile</a></li>
+
+            <li><a href = "index.html">Home</a></li>
+
+            <li><a href = LINK FOR AVAILABILITY CALENDAR>Availability Calendar</a></li>
+
+            <li><a href = LINK FOR MY DOCUMENTS>My Documents</a></li>
+
+            <li><a href = LINK FOR INTAKE FORMS>Itake Forms</a></li>
+
+            <li><a href = LINK FOR SETTINGS>Settings</a></li>
+
+        </ul>
+
+        <h1>Book Appointment</h1>
+    </nav>
+
+    <main>        
+        
+        <form action = "submit.html" method = "post">
+            
+            <!--Date mm/dd/yyyy-->
+            <div>
+                <label for = "date"><h3>Date:</h3></label>
+                <input type = "date" id = "date" name = "date">
+            </div>
+
+            <!--Time --:-- --  -->
+            <div>
+                <label for = "time"><h3>Time:</h3></label>
+                <input type = "time" id = "time" name = "time">
+            </div>
+
+            <!--Option for Handicap Accessible Room-->
+            <h3>Room Accommodations:</h3>
+            <div>
+                <input type = "radio" name = "room" id = "room1" value = "any" checked>
+                <label for = "room1">Any</label>
+            </div>
+
+            <div>
+                <input type = "radio" name = "room" id = "room2" value = "any">
+                <label for = "room2">Handicap Accessible</label>
+            </div>
+
+            <div>
+                <label for = "staff"><h3>Available Staff:</h3></label>
+                <select id = "staff" name = "staff">
+                    
+                </select>
+            </div>
+
+        </form>
+    </main>
+
+</body>
