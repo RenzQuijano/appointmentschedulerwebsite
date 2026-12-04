@@ -1,8 +1,11 @@
 <!--
     Author: Renz-Michael Quijano
     Date: 12/3/2026
-    Appointment Scheduler Webiste html
+    Appointment Scheduler Website html
     Appointment Booking Page
+
+    Update2: 12/3/2026
+    Finished form items for booking appointment
 
 -->
 <!DOCTYPE html>
@@ -53,18 +56,18 @@
             
             <!--Date mm/dd/yyyy-->
             <div>
-                <label for = "date"><h3>Date:</h3></label>
+                <h3><label for = "date">Date:</label></h3>
                 <input type = "date" id = "date" name = "date">
             </div>
 
             <!--Time --:-- --  -->
             <div>
-                <label for = "time"><h3>Time:</h3></label>
+                <h3><label for = "time">Time:</label></h3>
                 <input type = "time" id = "time" name = "time">
             </div>
 
             <!--Option for Handicap Accessible Room-->
-            <h3>Room Accommodations:</h3>
+            <h3><label>Room Accommodations:</label></h3>
             <div>
                 <input type = "radio" name = "room" id = "room1" value = "any" checked>
                 <label for = "room1">Any</label>
@@ -75,14 +78,30 @@
                 <label for = "room2">Handicap Accessible</label>
             </div>
 
+            <!--Option to select specific staff member-->
             <div>
-                <label for = "staff"><h3>Available Staff:</h3></label>
+                <h3><label for = "staff">Available Staff:</label></h3>
                 <select id = "staff" name = "staff">
-                    
+                    <option selected value = "none">Any</option>
+                    <option value = "Monroe">Dr. Monroe</option>
+                    <option value = "Gonzalez">Dr. Gonzalez</option>
+                    <option value = "Emily">Dr. Emily</option>
                 </select>
+            </div>
+
+            <!--User written response for reason of appointment-->
+            <div>
+                <h3><label for = "reason">Reason for Appointment:</label></h3>
+                <textarea id = "reason" placeholder = "Enter reason for appointment here." maxlength = "300"></textarea>
+            </div>
+
+            <div class = "form-btns">
+                <button type = "cancel" class = "btn-style cancel">Cancel</button>
+                <button type = "submit" class = "btn-style submit">Book</button>
             </div>
 
         </form>
     </main>
 
 </body>
+</html>

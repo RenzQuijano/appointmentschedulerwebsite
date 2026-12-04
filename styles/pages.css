@@ -1,0 +1,71 @@
+/*
+    Author: Renz-Michael Quijano
+    Date: 12/3/2026
+    Appointment Scheduler Pages Stylesheet
+
+    Update2: 12/3/2026
+    Finished styles for Book Appointment Page
+
+    */
+
+    form {
+        margin-left: 4.6em;
+        padding: 1em 0 1em 0;
+
+        h3 label{
+            font-size: 1.5em;
+            margin-bottom: 0.3em;
+        }
+
+        label {
+            font-size: 1.2em;
+        }
+
+        input {
+            font-size: 1.2em;
+            padding: 0.4em;
+            margin: 0.3em 0.6em 1em 0;
+        }
+
+        select {
+            font-size: 1.2em;
+            padding: 0.4em;
+            margin: 0.3em 0 1em 0;
+        }
+
+        textarea {
+            font-size: 1.2em;
+            padding: 0.4em;
+            width: 95%;
+            margin: 0.3em 0 1em 0;
+            
+        }
+
+        div {
+            width: 25em;
+        }
+
+        .form-btns {
+            display: flex;
+            justify-content:space-between;
+        }
+
+        .btn-style {
+            width: 8em;
+            font-weight: bold;
+            font-size: 1.2em;
+            padding: 1em 2em;
+            border-radius: 8px;
+        }
+
+        .cancel {
+            background-color:#EB4226;
+        }
+
+        .submit {
+            background-color:limegreen;
+        }
+
+
+    }
+    
