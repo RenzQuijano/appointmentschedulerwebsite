@@ -10,6 +10,10 @@
       Update: 12/3/2026
       Slightly lowered pop out menu.
       Will most likely change this to take up the entire side of the left screen that will pop out (hopefully)
+
+      Update: 12/4/2026
+      Made it so there is no bottom border for the booked appointment page
+
 */
 
 /*Menu Button*/
@@ -48,6 +52,9 @@ nav {
     align-items: center;
     gap: 12px;
     padding: 1em;
+}
+
+nav:not(.no-border) {
     border-bottom: 2px solid black;
 }
 

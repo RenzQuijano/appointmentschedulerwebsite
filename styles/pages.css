@@ -6,6 +6,8 @@
     Update2: 12/3/2026
     Finished styles for Book Appointment Page
 
+    Update: 12/5/2026
+    Did most of the styling for the Booked Appointment Page
     */
 
     form {
@@ -67,5 +69,52 @@
         }
 
 
+    }
+
+    
+    .centered-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .green-checkmark {
+        max-width: 150px;
+        margin-bottom: 1em;
+    }
+
+    .appt-booked-hd {
+        margin-bottom: 1em;
+    }
+
+    .appt-info-table {
+        display: block;
+        border: 2px solid black;
+        margin-bottom: 1em;
+        padding: 1em 2em 1em 2em;
+        border-radius: 15px;
+        background-color: lightgray;
+
+        td:first-child {
+            text-align: left;
+            padding-right: 1em;
+        }
+
+        td:last-child {
+            text-align: right;
+            padding-left: 1em;
+        }
+
+        td {
+            font-size: 1.2em;
+            padding-bottom: 1em;
+
+        }
+    }
+
+
+    .btn-home {
+        padding: 1em;
+        margin-bottom: 1em;
     }
     
