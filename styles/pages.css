@@ -23,10 +23,23 @@
             font-size: 1.2em;
         }
 
+        label[for = "file"] {
+            display: block;
+            font-size: 1.5em;
+            margin-bottom: 0.7em;            
+        }
+
         input {
             font-size: 1.2em;
             padding: 0.4em;
             margin: 0.3em 0.6em 1em 0;
+        }
+
+        input[type = "file"] {
+            display: block;
+            margin: 0;
+            padding: 0;
+            margin-bottom: 1em;
         }
 
         select {
@@ -116,5 +129,26 @@
     .btn-home {
         padding: 1em;
         margin-bottom: 1em;
+        background-color: lightgray;
+    }
+
+    form[action = "uploadfile"] {
+        margin: auto;
+        margin-top: 1em;
+        width: 30%;
+        border: 2px solid black;
+        border-radius: 10px;
+        padding: 1em 2em;
     }
     
+    .user-docs {
+        margin: auto;
+        margin-top: 1em;
+        width: 40%;
+        background-color: lightgray;
+        border: 2px solid black;
+        border-radius: 10px;
+        padding: 5em 1em;
+        text-align: center;
+
+    }

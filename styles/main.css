@@ -11,6 +11,8 @@
     Moved around the attributes for .btn-link so I could use it elsewhere.
     Made .new-appt have less exclusive attributes
 
+    Update: 12/6/2026
+    Put icons next to each main page's title
 */
 
 * {
@@ -20,16 +22,31 @@
 }
 
 header {
+    display: flex;
     background-color: lightgray;
     padding: 0.8em;
+    
 
     h3 {
         text-align: left;
         font-size: 1.5em;
+        margin-left: 0.6em;
     }
 }
 
 main {
+
+    h1 {
+        border-bottom: 2px solid black;
+        padding: 0.8em;
+
+        img {
+            width: 3%;
+            padding-right: 0.4em;
+            margin-bottom:-0.2em;
+        }
+    }
+    
 
     h2 {
         padding:  1em 2em;

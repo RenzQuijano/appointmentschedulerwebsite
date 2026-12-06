@@ -1,0 +1,71 @@
+<!--
+    Author: Renz-Michael Quijano
+    Date: 12/5/2026
+    Appointment Scheduler Website html
+    My Documents Page
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!--Add css files and image for tab here-->
+    <link rel = "stylesheet" href = "../styles/main.css">
+    <link rel = "stylesheet" href = "../styles/menu.css">
+    <link rel = "stylesheet" href = "../styles/pages.css">
+	<title>My Documents</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <!--Menu Button-->
+        <input type = "checkbox" id = "checkbox-toggle"/>
+		<label for = "checkbox-toggle" class = "menu-btn"></label>
+
+        <!--Menu List-->
+        <ul class = "menu">
+            <li><a href = LINK FOR PROFILE><img src = "../../appointmentschedulerwebsite/images/profile.png" alt = "Profile">Profile</a></li>
+
+            <li><a href = "../index.html"><img src = "../../appointmentschedulerwebsite/images/home.png" alt="Home">Home</a></li>
+
+            <li><a href = LINK FOR AVAILABILITY CALENDAR><img src = "../../appointmentschedulerwebsite/images/calendar.png" alt="Calendar">Availability Calendar</a></li>
+
+            <li><a class = "current"><img src = "../../appointmentschedulerwebsite/images/folder.png" alt="Folder">My Documents</a></li>
+
+            <li><a href = LINK FOR INTAKE FORMS><img src = "../../appointmentschedulerwebsite/images/file.png" alt="File">Intake Forms</a></li>
+
+            <li><a href = LINK FOR SETTINGS><img src = "../../appointmentschedulerwebsite/images/settings.png" alt="Settings">Settings</a></li>
+
+        </ul>
+        </nav>
+
+        <h3>Appointment<br>Keeper App</h3>
+
+    </header>
+
+    <main>
+
+    <h1><img src = "../images/folder.png" alt = "Folder">My Documents</h1>
+    
+
+    <div class = "user-docs">
+        <p>You have no documents uploaded yet.</p>
+
+    </div>
+
+    <div>
+        <form action = "uploadfile" method = "post" enctype = "multipart/form-data">
+            <label for="file">Choose a file to upload:</label>
+            <input type="file" id="file" name="file">
+            <input type="submit" value="Upload File">
+        </form>
+    </div>
+
+    </main>
+
+    </body>
+
+    </html>

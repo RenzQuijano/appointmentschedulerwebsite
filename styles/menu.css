@@ -14,28 +14,32 @@
       Update: 12/4/2026
       Made it so there is no bottom border for the booked appointment page
 
+      Update: 12/6/2026
+      Changed menu position on page and dropdown so it takes up the left side of the screen.
+      Added icons next to each menu
 */
 
 /*Menu Button*/
 .menu-btn {
-        position: relative;
-        padding: 1em;
-        color: black;
-    }
+    position: relative;
+    padding: 0.6em;
+    color: black;
+}
 
-    .menu-btn::after {
-        content: "\2630";
-    }
+.menu-btn::after {
+    content: "\2630";
+    font-size: 1.5em;
+}
 
-    #checkbox-toggle { display: none;}
+#checkbox-toggle { display: none;}
 
-    #checkbox-toggle:checked ~ .menu {
-        display: block;
-    }
+#checkbox-toggle:checked ~ .menu {
+    display: block;
+}
 
-    #checkbox-toggle:checked ~ .menu-btn::after {
-        content: "\2716";
-    }
+#checkbox-toggle:checked ~ .menu-btn::after {
+    content: "\2716";
+}
 
 
 /*Pages*/
@@ -44,29 +48,31 @@
     list-style-type: none;
     position: absolute;
     background-color:lightgray;
+
+    img {
+        width: 43%;
+        padding-right: 0.6em;
+    }
 }
 
 nav {
-    position:relative;
-    display: flex;
-    align-items: center;
+    position: relative;
     gap: 12px;
-    padding: 1em;
-}
-
-nav:not(.no-border) {
-    border-bottom: 2px solid black;
+    padding: 0.5em;
 }
 
 nav .menu {
-    margin-top: 24.7em;
-    margin-left: -1em;
+    margin-top: 1.7em;
+    margin-left: -1.3em;
+    height: 100dvb;
 
     a {
         text-decoration: none;
         color: black;
-        display: block;
-        padding: 1em;
+        padding: 1em 4em 1em 3em;
+        display: flex;
+        align-items: center;
+        font-size: 1.2em;
     }
 }
 
