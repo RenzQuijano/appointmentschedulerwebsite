@@ -13,6 +13,10 @@
 
     Update: 12/6/2026
     Put icons next to each main page's title
+
+    Update2: 12/6/2026
+    Added in background to all pages
+    Made the title of the website a link to the homepage
 */
 
 * {
@@ -25,25 +29,55 @@ header {
     display: flex;
     background-color: lightgray;
     padding: 0.8em;
+    border-bottom: 2px solid black;
+    align-items: center;
+    
     
 
-    h3 {
-        text-align: left;
+    a {
         font-size: 1.5em;
-        margin-left: 0.6em;
+        display: flex;
+        padding: 0 1em;
+        text-decoration: none;
+        color: black;
+        justify-content: space-between;
+        
+        img {  
+            width: 40px;
+        }
     }
+    .help-btn {
+            flex: 0 0 auto;
+            width: fit-content;
+            margin-left: auto;
+            width: 40px;
+        }
+
+    
+
+
 }
 
 main {
+    height: 100%;
+    background-color: white;
+    margin: auto;
+    min-height: 100dvb;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    
+    
+    
 
     h1 {
         border-bottom: 2px solid black;
         padding: 0.8em;
 
         img {
-            width: 3%;
+            width: 34px;
             padding-right: 0.4em;
-            margin-bottom:-0.2em;
+            margin-bottom: -0.1em;
         }
     }
     
@@ -53,12 +87,14 @@ main {
     }
 
     table {
-        padding-left: 3em;
+        align-self: center;
+        max-width: 80%;
+        width: 60%;
 
         .appt-link {
             display: flex;
             flex-direction: column;
-            padding: 1em;
+            padding: 1em 3em;
             margin-top: -3px;
             background-color: lightgray;
 
@@ -99,13 +135,31 @@ main {
     }
 
     .new-appt {
-        margin-left: 3.3em;
-        margin-top: 2em;
         background-color:limegreen;
-        padding: 1em;
+        padding: 2em 1em;
+        text-align: center;
+        align-self: center;
+        margin-top: 1em;
     }
     
 
 
 
 }
+
+@media (min-width: 1000px) { /*Large screens*/
+
+    html {
+        background-color: lightcyan;
+    }
+}
+
+@media (min-width: 800px) {
+
+    main {
+        border-left: 2px solid black;
+        border-right: 2px solid black;
+        width: 70%; 
+    }
+}
+

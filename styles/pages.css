@@ -8,6 +8,9 @@
 
     Update: 12/5/2026
     Did most of the styling for the Booked Appointment Page
+    
+    Update2: 12/6/2026
+    Fixed a little bit of the layout in the My Documents page
     */
 
     form {
@@ -15,12 +18,12 @@
         padding: 1em 0 1em 0;
 
         h3 label{
-            font-size: 1.5em;
+            font-size: calc(0.8em + 1vw);
             margin-bottom: 0.3em;
         }
 
         label {
-            font-size: 1.2em;
+            font-size: calc(0.7em + 1vw);
         }
 
         label[for = "file"] {
@@ -66,11 +69,13 @@
         }
 
         .btn-style {
-            width: 8em;
             font-weight: bold;
             font-size: 1.2em;
             padding: 1em 2em;
             border-radius: 8px;
+            text-decoration: none;
+            color: black;
+            border: 2px solid black;
         }
 
         .cancel {
@@ -94,10 +99,12 @@
     .green-checkmark {
         max-width: 150px;
         margin-bottom: 1em;
+        margin-top: 3em;
     }
 
     .appt-booked-hd {
-        margin-bottom: 1em;
+        border-color:white;
+        text-align: center;
     }
 
     .appt-info-table {
@@ -108,18 +115,20 @@
         border-radius: 15px;
         background-color: lightgray;
 
+
         td:first-child {
             text-align: left;
-            padding-right: 1em;
+          
         }
 
         td:last-child {
+            width: 100%;
             text-align: right;
-            padding-left: 1em;
+            
         }
 
         td {
-            font-size: 1.2em;
+            font-size: calc(0.9em + 1vw);
             padding-bottom: 1em;
 
         }
@@ -127,7 +136,7 @@
 
 
     .btn-home {
-        padding: 1em;
+        padding: calc(1em + 1vw);
         margin-bottom: 1em;
         background-color: lightgray;
     }
@@ -135,6 +144,7 @@
     form[action = "uploadfile"] {
         margin: auto;
         margin-top: 1em;
+        margin-bottom: 6em;
         width: 30%;
         border: 2px solid black;
         border-radius: 10px;
